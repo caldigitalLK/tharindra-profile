@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ChevronDown } from 'lucide-react'
+import { ChevronDown, Circle } from 'lucide-react'
 
 export default function HeroSection() {
   const scrollToNext = () => {
@@ -31,9 +31,11 @@ export default function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2, duration: 0.6 }}
-            className="text-sm font-mono zen-text tracking-wide"
+            className="flex items-center justify-center space-x-3 text-sm font-mono zen-text tracking-wide"
           >
-            こんにちは / Hello
+            <Circle className="w-2 h-2 fill-sumi-400 text-sumi-400" />
+            <span>こんにちは / Hello</span>
+            <Circle className="w-2 h-2 fill-sumi-400 text-sumi-400" />
           </motion.div>
 
           {/* Main heading */}

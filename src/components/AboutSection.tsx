@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import BentoCard from './BentoCard'
-import { Building2, Award, Users, Globe } from 'lucide-react'
+import { Building2, Award, Users, Globe, Target, Lightbulb, Compass, Gem } from 'lucide-react'
 
 export default function AboutSection() {
   return (
@@ -27,7 +27,9 @@ export default function AboutSection() {
           <BentoCard size="large" delay={0.1}>
             <div className="h-full flex flex-col">
               <div className="flex items-center mb-4">
-                <Building2 className="w-8 h-8 text-sumi-600 mr-3" />
+                <div className="p-2 rounded-xl bg-gradient-to-br from-slate-500 to-slate-700 mr-3">
+                  <Building2 className="w-6 h-6 text-white" />
+                </div>
                 <h3 className="text-xl zen-heading">Leadership Role</h3>
               </div>
               <p className="zen-text flex-grow">
@@ -41,7 +43,9 @@ export default function AboutSection() {
 
           <BentoCard size="medium" delay={0.2}>
             <div className="flex items-center mb-4">
-              <Award className="w-6 h-6 text-sumi-600 mr-3" />
+              <div className="p-2 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 mr-3">
+                <Gem className="w-5 h-5 text-white" />
+              </div>
               <h3 className="text-lg zen-heading">Recognition</h3>
             </div>
             <p className="zen-text">
@@ -52,7 +56,9 @@ export default function AboutSection() {
 
           <BentoCard size="medium" delay={0.3}>
             <div className="flex items-center mb-4">
-              <Users className="w-6 h-6 text-sumi-600 mr-3" />
+              <div className="p-2 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 mr-3">
+                <Target className="w-5 h-5 text-white" />
+              </div>
               <h3 className="text-lg zen-heading">Team Leadership</h3>
             </div>
             <p className="zen-text">
@@ -63,7 +69,9 @@ export default function AboutSection() {
 
           <BentoCard size="medium" delay={0.4}>
             <div className="flex items-center mb-4">
-              <Globe className="w-6 h-6 text-sumi-600 mr-3" />
+              <div className="p-2 rounded-xl bg-gradient-to-br from-violet-500 to-purple-600 mr-3">
+                <Compass className="w-5 h-5 text-white" />
+              </div>
               <h3 className="text-lg zen-heading">Vision</h3>
             </div>
             <p className="zen-text">
@@ -73,7 +81,12 @@ export default function AboutSection() {
           </BentoCard>
 
           <BentoCard size="medium" delay={0.5} className="md:col-span-2">
-            <h3 className="text-lg zen-heading mb-4">Philosophy</h3>
+            <div className="flex items-center mb-4">
+              <div className="p-2 rounded-xl bg-gradient-to-br from-rose-500 to-pink-600 mr-3">
+                <Lightbulb className="w-5 h-5 text-white" />
+              </div>
+              <h3 className="text-lg zen-heading">Philosophy</h3>
+            </div>
             <p className="zen-text mb-4">
               I believe technology should remove barriers to investing. My goal is to create platforms 
               that are fast, secure, and easy to use, so more people in Sri Lanka can confidently 

@@ -75,7 +75,7 @@ export default function Footer() {
                   onClick={() => document.getElementById('achievements')?.scrollIntoView({ behavior: 'smooth' })}
                   className="hover:text-white transition-colors duration-200"
                 >
-                  Achievements
+                  Highlights
                 </button>
               </li>
               <li>

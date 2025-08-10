@@ -39,7 +39,7 @@ export default function Navigation() {
               onClick={() => scrollToSection('achievements')}
               className="zen-text hover:text-sumi-900 transition-colors duration-200"
             >
-              Achievements
+              Highlights
             </button>
             <button
               onClick={() => scrollToSection('focus')}

@@ -2,39 +2,44 @@
 
 import { motion } from 'framer-motion'
 import BentoCard from './BentoCard'
-import { Smartphone, CreditCard, Clock, Cloud, Video, FileCheck } from 'lucide-react'
+import { Smartphone, CreditCard, Clock, Cloud, Video, FileCheck, Sparkles, Zap, Star } from 'lucide-react'
 
 export default function AchievementsSection() {
   const achievements = [
     {
-      icon: Video,
+      icon: Sparkles,
       title: "Digital Onboarding",
       description: "Led the rollout of digital onboarding for capital market products, introducing video KYC and e-signatures.",
-      impact: "Reduced onboarding time by 80%"
+      impact: "Reduced onboarding time by 80%",
+      gradient: "from-blue-500 to-indigo-600"
     },
     {
-      icon: Smartphone,
+      icon: Star,
       title: "CAL Online Platform",
       description: "Directed the launch of the CAL Online App & Portal, giving investors 24/7 access to their portfolios.",
-      impact: "24/7 portfolio access"
+      impact: "24/7 portfolio access",
+      gradient: "from-purple-500 to-pink-600"
     },
     {
-      icon: CreditCard,
+      icon: Zap,
       title: "Payment Integration",
       description: "Integrated JustPay to simplify payments for our clients.",
-      impact: "Streamlined transactions"
+      impact: "Streamlined transactions",
+      gradient: "from-orange-500 to-red-600"
     },
     {
       icon: Clock,
       title: "Instant Redemption",
       description: "Introduced instant redemption for unit trust investments, even on weekends and public holidays.",
-      impact: "365-day accessibility"
+      impact: "365-day accessibility",
+      gradient: "from-green-500 to-emerald-600"
     },
     {
       icon: Cloud,
       title: "Cloud Migration",
       description: "Transitioned our core infrastructure to a secure cloud environment, improving speed, scalability, and security.",
-      impact: "Enhanced performance & security"
+      impact: "Enhanced performance & security",
+      gradient: "from-cyan-500 to-blue-600"
     }
   ]
 
@@ -48,7 +53,7 @@ export default function AchievementsSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl zen-heading mb-6">What I've Achieved</h2>
+          <h2 className="text-4xl md:text-5xl zen-heading mb-6">Highlights</h2>
           <div className="w-24 h-1 bg-sumi-300 mx-auto mb-8" />
           <p className="text-xl zen-text max-w-3xl mx-auto leading-relaxed">
             Key innovations and digital transformations that have revolutionized 
@@ -66,7 +71,9 @@ export default function AchievementsSection() {
             >
               <div className="h-full flex flex-col">
                 <div className="flex items-center mb-4">
-                  <achievement.icon className="w-8 h-8 text-sumi-600 mr-3" />
+                  <div className={`p-2 rounded-xl bg-gradient-to-br ${achievement.gradient} mr-3`}>
+                    <achievement.icon className="w-6 h-6 text-white" />
+                  </div>
                   <h3 className="text-lg zen-heading">{achievement.title}</h3>
                 </div>
                 <p className="zen-text mb-4 flex-grow">
