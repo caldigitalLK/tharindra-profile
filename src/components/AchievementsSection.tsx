@@ -44,7 +44,7 @@ export default function AchievementsSection() {
   ]
 
   return (
-    <section id="achievements" className="py-20 px-6 bg-zen-50">
+    <section id="achievements" className="py-20 px-6 bg-zen-50" aria-labelledby="highlights-heading">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -53,7 +53,7 @@ export default function AchievementsSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl zen-heading mb-6">Highlights</h2>
+          <h2 id="highlights-heading" className="text-4xl md:text-5xl zen-heading mb-6">Highlights</h2>
           <div className="w-24 h-1 bg-sumi-300 mx-auto mb-8" />
           <p className="text-xl zen-text max-w-3xl mx-auto leading-relaxed">
             Key innovations and digital transformations that have revolutionized 

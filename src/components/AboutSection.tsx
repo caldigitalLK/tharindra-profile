@@ -6,7 +6,7 @@ import { Building2, Award, Users, Globe, Target, Lightbulb, Compass, Gem } from 
 
 export default function AboutSection() {
   return (
-    <section id="about" className="py-20 px-6">
+    <section id="about" className="py-20 px-6" aria-labelledby="about-heading">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -15,7 +15,7 @@ export default function AboutSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl zen-heading mb-6">About Me</h2>
+          <h2 id="about-heading" className="text-4xl md:text-5xl zen-heading mb-6">About Me</h2>
           <div className="w-24 h-1 bg-sumi-300 mx-auto mb-8" />
           <p className="text-xl zen-text max-w-3xl mx-auto leading-relaxed">
             Leading digital transformation at Capital Alliance PLC, making investing more accessible 

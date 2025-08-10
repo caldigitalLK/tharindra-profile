@@ -2,18 +2,57 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Tharindra Kulasinghe - Chief Information Officer',
-  description: 'Chief Information Officer at Capital Alliance, driving digital transformation and technology innovation in Sri Lanka\'s financial sector.',
-  keywords: 'CIO, Technology Leadership, Digital Transformation, Capital Alliance, Sri Lanka, FinTech',
-  authors: [{ name: 'Tharindra Kulasinghe' }],
-  robots: 'index, follow',
+  title: 'Tharindra Kulasinghe - Chief Information Officer | Digital Transformation Leader',
+  description: 'Chief Information Officer at Capital Alliance PLC, driving digital transformation and technology innovation in Sri Lanka\'s financial sector. National CIO List 2024 recipient, youngest CIO recognized for fintech leadership.',
+  keywords: [
+    'Tharindra Kulasinghe',
+    'Chief Information Officer',
+    'CIO',
+    'Capital Alliance',
+    'Digital Transformation',
+    'Technology Leadership',
+    'FinTech',
+    'Sri Lanka',
+    'Financial Technology',
+    'Innovation',
+    'National CIO List 2024',
+    'CAL Foundation',
+    'Social Impact',
+    'Digital Onboarding',
+    'Cloud Migration',
+    'Cybersecurity',
+    'AI Analytics',
+    'Payment Integration'
+  ].join(', '),
+  authors: [{ name: 'Tharindra Kulasinghe', url: 'https://www.linkedin.com/in/tharindra/' }],
+  robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   metadataBase: new URL('https://tharindra-profile.pages.dev'),
+  alternates: {
+    canonical: 'https://tharindra-profile.pages.dev',
+  },
   openGraph: {
-    title: 'Tharindra Kulasinghe - Chief Information Officer',
-    description: 'Chief Information Officer at Capital Alliance, driving digital transformation and technology innovation.',
-    type: 'website',
+    title: 'Tharindra Kulasinghe - Chief Information Officer | Digital Transformation Leader',
+    description: 'Chief Information Officer at Capital Alliance PLC, driving digital transformation and technology innovation in Sri Lanka\'s financial sector. National CIO List 2024 recipient.',
+    type: 'profile',
     locale: 'en_US',
-  }
+    url: 'https://tharindra-profile.pages.dev',
+    siteName: 'Tharindra Kulasinghe - Professional Profile',
+    images: [
+      {
+        url: '/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Tharindra Kulasinghe - Chief Information Officer at Capital Alliance',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Tharindra Kulasinghe - Chief Information Officer',
+    description: 'Digital transformation leader at Capital Alliance PLC. National CIO List 2024 recipient.',
+    images: ['/og-image.jpg'],
+  },
+  category: 'Technology Leadership',
 }
 
 export const viewport = {
@@ -26,8 +65,81 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tharindra Kulasinghe",
+    "jobTitle": "Chief Information Officer",
+    "description": "Chief Information Officer at Capital Alliance PLC, driving digital transformation and technology innovation in Sri Lanka's financial sector. National CIO List 2024 recipient.",
+    "url": "https://tharindra-profile.pages.dev",
+    "image": "https://tharindra-profile.pages.dev/og-image.jpg",
+    "sameAs": [
+      "https://www.linkedin.com/in/tharindra/",
+      "https://cal.lk"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Capital Alliance PLC",
+      "url": "https://cal.lk",
+      "description": "Leading financial services company in Sri Lanka"
+    },
+    "knowsAbout": [
+      "Digital Transformation",
+      "Financial Technology",
+      "Cloud Computing",
+      "Cybersecurity",
+      "Artificial Intelligence",
+      "Data Analytics",
+      "Payment Systems",
+      "Software Development",
+      "Technology Leadership",
+      "Innovation Management"
+    ],
+    "award": [
+      {
+        "@type": "Achievement",
+        "name": "National CIO List 2024",
+        "description": "Recognized as one of the youngest CIOs in Sri Lanka by the Computer Society of Sri Lanka",
+        "dateReceived": "2024"
+      }
+    ],
+    "alumniOf": [
+      {
+        "@type": "Organization",
+        "name": "Computer Society of Sri Lanka"
+      }
+    ],
+    "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Chief Information Officer",
+      "description": "Technology leadership role focused on digital transformation and innovation",
+      "occupationLocation": {
+        "@type": "Place",
+        "name": "Sri Lanka"
+      },
+      "skills": [
+        "Digital Transformation",
+        "Technology Strategy",
+        "Cloud Computing",
+        "Cybersecurity",
+        "AI & Analytics",
+        "Payment Integration",
+        "Team Leadership",
+        "Innovation Management"
+      ]
+    }
+  }
+
   return (
     <html lang="en" className="scroll-smooth">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData),
+          }}
+        />
+      </head>
       <body className="font-japanese antialiased">
         {children}
       </body>

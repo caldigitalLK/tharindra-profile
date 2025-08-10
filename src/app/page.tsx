@@ -10,13 +10,15 @@ import Footer from '@/components/Footer'
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen" role="main">
       <Navigation />
-      <HeroSection />
-      <AboutSection />
-      <AchievementsSection />
-      <FocusSection />
-      <SocialImpactSection />
+      <article itemScope itemType="https://schema.org/Person">
+        <HeroSection />
+        <AboutSection />
+        <AchievementsSection />
+        <FocusSection />
+        <SocialImpactSection />
+      </article>
       <Footer />
     </main>
   )

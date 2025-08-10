@@ -12,7 +12,7 @@ export default function HeroSection() {
   }
 
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden">
+    <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden" itemScope itemType="https://schema.org/Person">
       {/* Background Elements */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-zen-100 rounded-full blur-3xl opacity-30 floating" />
@@ -45,6 +45,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4, duration: 0.8 }}
               className="text-5xl md:text-7xl font-light zen-heading tracking-tight"
+              itemProp="name"
             >
               Tharindra
               <br />
@@ -59,11 +60,11 @@ export default function HeroSection() {
               transition={{ delay: 0.6, duration: 0.8 }}
               className="space-y-2"
             >
-              <p className="text-xl md:text-2xl zen-text font-light">
+              <p className="text-xl md:text-2xl zen-text font-light" itemProp="jobTitle">
                 Chief Information Officer
               </p>
-              <p className="text-lg zen-text opacity-80">
-                Capital Alliance PLC
+              <p className="text-lg zen-text opacity-80" itemProp="worksFor" itemScope itemType="https://schema.org/Organization">
+                <span itemProp="name">Capital Alliance PLC</span>
               </p>
             </motion.div>
           </div>
@@ -74,6 +75,7 @@ export default function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.8, duration: 0.8 }}
             className="text-lg zen-text max-w-2xl mx-auto leading-relaxed"
+            itemProp="description"
           >
             Driving digital transformation and technology innovation in Sri Lanka's financial sector. 
             Recognized in the National CIO List 2024.
