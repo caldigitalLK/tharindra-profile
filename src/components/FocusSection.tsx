@@ -10,25 +10,25 @@ export default function FocusSection() {
       icon: TrendingUp,
       title: "Digital Expansion",
       description: "Expanding digital access to CAL's full range of investment products, making sophisticated financial tools available to everyone.",
-      color: "from-blue-500 to-blue-600"
+      color: "from-gray-400 to-gray-600"
     },
     {
       icon: Brain,
       title: "AI & Analytics",
       description: "Using AI and data analytics to deliver better client insights, personalized investment recommendations, and market intelligence.",
-      color: "from-purple-500 to-purple-600"
+      color: "from-gray-400 to-gray-600"
     },
     {
       icon: Zap,
       title: "Automation",
       description: "Streamlining operations through intelligent automation, reducing manual processes and improving efficiency across all touchpoints.",
-      color: "from-orange-500 to-orange-600"
+      color: "from-gray-400 to-gray-600"
     },
     {
       icon: Shield,
       title: "Cybersecurity",
       description: "Enhancing cybersecurity to protect client and company data with advanced threat detection and prevention systems.",
-      color: "from-green-500 to-green-600"
+      color: "from-gray-400 to-gray-600"
     }
   ]
 

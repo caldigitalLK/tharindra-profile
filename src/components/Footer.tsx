@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ExternalLink, Mail, Linkedin } from 'lucide-react'
+import { ExternalLink, Linkedin } from 'lucide-react'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -27,22 +27,13 @@ export default function Footer() {
               <motion.a
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
-                href="https://www.linkedin.com/in/tharindra-kulasinghe"
+                href="https://www.linkedin.com/in/tharindra/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 bg-white/10 rounded-full hover:bg-white/20 transition-colors duration-200"
                 aria-label="LinkedIn Profile"
               >
                 <Linkedin size={20} />
-              </motion.a>
-              <motion.a
-                whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.95 }}
-                href="mailto:contact@tharindra.dev"
-                className="p-2 bg-white/10 rounded-full hover:bg-white/20 transition-colors duration-200"
-                aria-label="Email Contact"
-              >
-                <Mail size={20} />
               </motion.a>
               <motion.a
                 whileHover={{ scale: 1.1 }}
@@ -104,7 +95,7 @@ export default function Footer() {
               <div>
                 <p className="text-sm">Professional</p>
                 <a 
-                  href="https://www.linkedin.com/in/tharindra-kulasinghe"
+                  href="https://www.linkedin.com/in/tharindra/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors duration-200"
@@ -121,15 +112,6 @@ export default function Footer() {
                   className="hover:text-white transition-colors duration-200"
                 >
                   Capital Alliance
-                </a>
-              </div>
-              <div>
-                <p className="text-sm">Email</p>
-                <a 
-                  href="mailto:contact@tharindra.dev"
-                  className="hover:text-white transition-colors duration-200"
-                >
-                  contact@tharindra.dev
                 </a>
               </div>
             </div>

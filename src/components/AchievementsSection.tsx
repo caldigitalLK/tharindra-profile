@@ -11,35 +11,35 @@ export default function AchievementsSection() {
       title: "Digital Onboarding",
       description: "Led the rollout of digital onboarding for capital market products, introducing video KYC and e-signatures.",
       impact: "Reduced onboarding time by 80%",
-      gradient: "from-blue-500 to-indigo-600"
+      gradient: "from-gray-400 to-gray-600"
     },
     {
       icon: Star,
       title: "CAL Online Platform",
       description: "Directed the launch of the CAL Online App & Portal, giving investors 24/7 access to their portfolios.",
       impact: "24/7 portfolio access",
-      gradient: "from-purple-500 to-pink-600"
+      gradient: "from-gray-400 to-gray-600"
     },
     {
       icon: Zap,
       title: "Payment Integration",
       description: "Integrated JustPay to simplify payments for our clients.",
       impact: "Streamlined transactions",
-      gradient: "from-orange-500 to-red-600"
+      gradient: "from-gray-400 to-gray-600"
     },
     {
       icon: Clock,
       title: "Instant Redemption",
       description: "Introduced instant redemption for unit trust investments, even on weekends and public holidays.",
       impact: "365-day accessibility",
-      gradient: "from-green-500 to-emerald-600"
+      gradient: "from-gray-400 to-gray-600"
     },
     {
       icon: Cloud,
       title: "Cloud Migration",
       description: "Transitioned our core infrastructure to a secure cloud environment, improving speed, scalability, and security.",
       impact: "Enhanced performance & security",
-      gradient: "from-cyan-500 to-blue-600"
+      gradient: "from-gray-400 to-gray-600"
     }
   ]
 

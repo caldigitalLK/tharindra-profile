@@ -84,18 +84,8 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.0, duration: 0.8 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8"
+            className="flex justify-center items-center pt-8"
           >
-            <motion.a
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              href="https://cal.lk"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-3 bg-sumi-900 text-white rounded-full hover:bg-sumi-800 transition-colors duration-200 zen-shadow"
-            >
-              Visit CAL
-            </motion.a>
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}

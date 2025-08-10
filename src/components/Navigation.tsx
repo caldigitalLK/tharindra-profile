@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ExternalLink, Mail } from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
 
 export default function Navigation() {
   const scrollToSection = (id: string) => {
@@ -59,22 +59,13 @@ export default function Navigation() {
             <motion.a
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              href="https://www.linkedin.com/in/tharindra-kulasinghe"
+              href="https://www.linkedin.com/in/tharindra/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 zen-text hover:text-sumi-900 transition-colors duration-200"
               aria-label="LinkedIn Profile"
             >
               <ExternalLink size={20} />
-            </motion.a>
-            <motion.a
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              href="mailto:contact@tharindra.dev"
-              className="p-2 zen-text hover:text-sumi-900 transition-colors duration-200"
-              aria-label="Email Contact"
-            >
-              <Mail size={20} />
             </motion.a>
           </div>
         </div>

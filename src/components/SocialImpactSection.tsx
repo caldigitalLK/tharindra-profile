@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import BentoCard from './BentoCard'
-import { Heart, GraduationCap, Briefcase, Users, Flower, TreePine, Waves } from 'lucide-react'
+import { Heart } from 'lucide-react'
 
 export default function SocialImpactSection() {
   return (
@@ -22,17 +22,17 @@ export default function SocialImpactSection() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="max-w-4xl mx-auto">
           {/* Main social impact card */}
-          <BentoCard size="large" delay={0.1} className="md:col-span-2 md:row-span-2">
-            <div className="h-full flex flex-col">
-              <div className="flex items-center mb-6">
-                <div className="p-3 rounded-xl bg-gradient-to-br from-red-500 to-rose-600 mr-3">
+          <BentoCard size="large" delay={0.1} className="col-span-full">
+            <div className="text-center">
+              <div className="flex items-center justify-center mb-6">
+                <div className="p-3 rounded-xl bg-gradient-to-br from-gray-500 to-gray-600 mr-3">
                   <Heart className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="text-2xl zen-heading">Social Empowerment</h3>
               </div>
-              <div className="space-y-6 flex-grow">
+              <div className="space-y-6 max-w-3xl mx-auto">
                 <p className="zen-text text-lg leading-relaxed">
                   In addition to my work in technology, I'm actively involved with the CAL Foundation, 
                   our platform for driving social impact. Through the Foundation, we support initiatives 
@@ -51,44 +51,6 @@ export default function SocialImpactSection() {
                   </p>
                 </div>
               </div>
-            </div>
-          </BentoCard>
-
-          {/* Impact areas */}
-          <BentoCard size="small" delay={0.2}>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Flower className="w-8 h-8 text-white" />
-              </div>
-              <h4 className="zen-heading text-lg mb-2">Education</h4>
-              <p className="zen-text text-sm">
-                Supporting educational initiatives that create opportunities for skill development and learning.
-              </p>
-            </div>
-          </BentoCard>
-
-          <BentoCard size="small" delay={0.3}>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <TreePine className="w-8 h-8 text-white" />
-              </div>
-              <h4 className="zen-heading text-lg mb-2">Entrepreneurship</h4>
-              <p className="zen-text text-sm">
-                Fostering entrepreneurial spirit and providing resources for business development.
-              </p>
-            </div>
-          </BentoCard>
-
-          <BentoCard size="medium" delay={0.4} className="md:col-span-1">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Waves className="w-8 h-8 text-white" />
-              </div>
-              <h4 className="zen-heading text-lg mb-3">Community Development</h4>
-              <p className="zen-text">
-                Building stronger communities through collaborative projects that address local needs 
-                and create sustainable improvements in quality of life.
-              </p>
             </div>
           </BentoCard>
         </div>
