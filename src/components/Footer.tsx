@@ -85,6 +85,14 @@ export default function Footer() {
                   Social Impact
                 </button>
               </li>
+              <li>
+                <a
+                  href="/media"
+                  className="hover:text-white transition-colors duration-200"
+                >
+                  Media
+                </a>
+              </li>
             </ul>
           </div>
 

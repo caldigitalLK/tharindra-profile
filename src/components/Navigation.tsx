@@ -53,6 +53,12 @@ export default function Navigation() {
             >
               Social Impact
             </button>
+            <a
+              href="/media"
+              className="zen-text hover:text-sumi-900 transition-colors duration-200"
+            >
+              Media
+            </a>
           </div>
 
           <div className="flex items-center space-x-4">
