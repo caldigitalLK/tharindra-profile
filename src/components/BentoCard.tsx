@@ -19,9 +19,9 @@ export default function BentoCard({
   hover = true 
 }: BentoCardProps) {
   const sizeClasses = {
-    small: 'col-span-1 row-span-1',
-    medium: 'col-span-2 row-span-1', 
-    large: 'col-span-2 row-span-2'
+    small: '',
+    medium: 'sm:col-span-2', 
+    large: 'sm:col-span-2 lg:col-span-2'
   }
 
   return (

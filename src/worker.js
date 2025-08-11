@@ -28,6 +28,12 @@ async function handleEvent(event) {
   const url = new URL(event.request.url)
   let options = {}
 
+  // Redirect HTTP to HTTPS
+  if (url.protocol === 'http:') {
+    const httpsUrl = url.toString().replace('http:', 'https:')
+    return Response.redirect(httpsUrl, 301)
+  }
+
   try {
     if (DEBUG) {
       // customize caching
@@ -48,6 +54,7 @@ async function handleEvent(event) {
     response.headers.set('X-Frame-Options', 'DENY')
     response.headers.set('Referrer-Policy', 'unsafe-url')
     response.headers.set('Feature-Policy', 'none')
+    response.headers.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload')
     
     // Cache static assets
     if (url.pathname.includes('/_next/static/')) {
