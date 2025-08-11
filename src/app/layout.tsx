@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Tharindra Kulasinghe - Chief Information Officer',
-  description: 'Chief Information Officer at Capital Alliance PLC (CAL), Sri Lanka\'s leading investment firm, spearheading comprehensive digital transformation initiatives across capital markets. Named in the prestigious National CIO List 2024 by the Computer Society of Sri Lanka as one of the youngest CIOs to receive this recognition. Leading innovative technology strategies including AI-powered investment analytics, blockchain integration for secure transactions, cloud infrastructure modernization, and advanced cybersecurity frameworks. Successfully launched CAL Online App & Portal providing 24/7 portfolio access, implemented video KYC and e-signature solutions for seamless digital onboarding, integrated JustPay payment systems, and introduced instant redemption capabilities for unit trust investments. Driving fintech innovation through systematic investment planning (SIP) automation, real-time market data analytics, and mobile-first investment platforms. Championing sustainable technology practices while ensuring regulatory compliance and data protection standards. Passionate about democratizing investment access through user-friendly digital solutions that remove traditional barriers to capital market participation in Sri Lanka.',
+  description: 'Tharindra Kulasinghe, CIO at Capital Alliance Sri Lanka. National CIO List 2024 recipient driving digital transformation & fintech innovation.',
   keywords: [
     'Tharindra Kulasinghe',
     'Chief Information Officer',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Tharindra Kulasinghe - Chief Information Officer',
-    description: 'Chief Information Officer at Capital Alliance PLC, driving digital transformation and technology innovation in Sri Lanka\'s financial sector. National CIO List 2024 recipient.',
+    description: 'Tharindra Kulasinghe, CIO at Capital Alliance Sri Lanka. National CIO List 2024 recipient driving digital transformation & fintech innovation.',
     type: 'profile',
     locale: 'en_US',
     url: 'https://tharindra.com',
