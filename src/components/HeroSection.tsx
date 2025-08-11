@@ -12,7 +12,7 @@ export default function HeroSection() {
   }
 
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden" itemScope itemType="https://schema.org/Person">
+    <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20 sm:pt-24" itemScope itemType="https://schema.org/Person">
       {/* Background Elements */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-zen-100 rounded-full blur-3xl opacity-30 floating" />
