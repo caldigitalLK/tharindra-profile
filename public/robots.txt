@@ -42,7 +42,7 @@ Disallow: /_next/static/
 Disallow: /api/
 
 # Sitemap location
-Sitemap: https://tharindra-profile.pages.dev/sitemap.xml
+Sitemap: https://tharindra.com/sitemap.xml
 
 # Host preference
-Host: https://tharindra-profile.pages.dev
+Host: https://tharindra.com

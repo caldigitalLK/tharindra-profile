@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://tharindra-profile.pages.dev'
+  const baseUrl = 'https://tharindra.com'
   const lastModified = new Date()
 
   return [

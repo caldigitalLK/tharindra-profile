@@ -26,16 +26,16 @@ export const metadata: Metadata = {
   ].join(', '),
   authors: [{ name: 'Tharindra Kulasinghe', url: 'https://www.linkedin.com/in/tharindra/' }],
   robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
-  metadataBase: new URL('https://tharindra-profile.pages.dev'),
+  metadataBase: new URL('https://tharindra.com'),
   alternates: {
-    canonical: 'https://tharindra-profile.pages.dev',
+    canonical: 'https://tharindra.com',
   },
   openGraph: {
     title: 'Tharindra Kulasinghe - Chief Information Officer | Digital Transformation Leader',
     description: 'Chief Information Officer at Capital Alliance PLC, driving digital transformation and technology innovation in Sri Lanka\'s financial sector. National CIO List 2024 recipient.',
     type: 'profile',
     locale: 'en_US',
-    url: 'https://tharindra-profile.pages.dev',
+    url: 'https://tharindra.com',
     siteName: 'Tharindra Kulasinghe - Professional Profile',
     images: [
       {
@@ -71,8 +71,8 @@ export default function RootLayout({
     "name": "Tharindra Kulasinghe",
     "jobTitle": "Chief Information Officer",
     "description": "Chief Information Officer at Capital Alliance PLC, driving digital transformation and technology innovation in Sri Lanka's financial sector. National CIO List 2024 recipient.",
-    "url": "https://tharindra-profile.pages.dev",
-    "image": "https://tharindra-profile.pages.dev/og-image.jpg",
+    "url": "https://tharindra.com",
+    "image": "https://tharindra.com/og-image.jpg",
     "sameAs": [
       "https://www.linkedin.com/in/tharindra/",
       "https://cal.lk"
