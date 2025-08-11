@@ -2,12 +2,29 @@
 
 import { motion } from 'framer-motion'
 import { ExternalLink } from 'lucide-react'
+import { usePathname } from 'next/navigation'
 
 export default function Navigation() {
+  const pathname = usePathname()
+  const isHomePage = pathname === '/'
+
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id)
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
+    if (isHomePage) {
+      const element = document.getElementById(id)
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' })
+      }
+    } else {
+      // Navigate to home page with section anchor
+      window.location.href = `/#${id}`
+    }
+  }
+
+  const handleLogoClick = () => {
+    if (isHomePage) {
+      scrollToSection('hero')
+    } else {
+      window.location.href = '/'
     }
   }
 
@@ -23,7 +40,7 @@ export default function Navigation() {
           <motion.div
             whileHover={{ scale: 1.05 }}
             className="font-mono text-lg font-medium zen-heading cursor-pointer"
-            onClick={() => scrollToSection('hero')}
+            onClick={handleLogoClick}
           >
             TK
           </motion.div>
