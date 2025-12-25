@@ -96,12 +96,6 @@ export default function Navigation() {
                 Highlights
               </button>
               <button
-                onClick={() => scrollToSection('focus')}
-                className="zen-text hover:text-sumi-900 transition-colors duration-200"
-              >
-                Focus
-              </button>
-              <button
                 onClick={() => scrollToSection('social')}
                 className="zen-text hover:text-sumi-900 transition-colors duration-200"
               >
@@ -166,12 +160,6 @@ export default function Navigation() {
                   className="text-left zen-text hover:text-sumi-900 transition-colors duration-200 py-2"
                 >
                   Highlights
-                </button>
-                <button
-                  onClick={() => scrollToSection('focus')}
-                  className="text-left zen-text hover:text-sumi-900 transition-colors duration-200 py-2"
-                >
-                  Focus
                 </button>
                 <button
                   onClick={() => scrollToSection('social')}
